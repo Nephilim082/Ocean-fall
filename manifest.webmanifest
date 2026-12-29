@@ -1,0 +1,18 @@
+{
+  "name": "OCEAN FALL — Ocean Survival",
+  "short_name": "OCEAN FALL",
+  "description": "لعبة بقاء جماعية في المحيط",
+  "start_url": "/",
+  "display": "standalone",
+  "orientation": "landscape",
+  "background_color": "#075b7b",
+  "theme_color": "#075b7b",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

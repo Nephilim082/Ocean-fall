@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover"><meta name="theme-color" content="#075b7b"><link rel="manifest" href="manifest.webmanifest"><link rel="apple-touch-icon" href="icon.svg">
+<title>OCEAN FALL — Survival</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="loading">OCEAN FALL <small>جاري تجهيز المحيط...</small></div>
+<div id="hud">
+  <header><strong>OCEAN FALL</strong><span id="status">غير متصل</span><span id="count">1 / 20</span></header>
+  <section class="resources"><span>🪵 خشب: <b id="wood">12</b></span><span>🧴 بلاستيك: <b id="plastic">8</b></span><span>🔩 خردة: <b id="scrap">4</b></span></section>
+  <div class="crosshair">+</div>
+  <div id="mobileControls">
+    <div id="stickBase"><div id="stickKnob"></div></div>
+    <div class="mobileActions"><button id="collectBtn">جمع</button><button id="buildBtn">بناء</button></div>
+    <div class="lookHint">اسحب على الشاشة لتحريك الكاميرا</div>
+  </div>
+  <section class="help">WASD حركة · الماوس نظر · E جمع موارد · B بناء أرضية · Enter محادثة · Esc تحرير الماوس</section>
+  <section id="chat"><div id="messages"><p class="system">مرحباً بك في المحيط. ابحث عن الموارد ووسّع طوفك!</p></div><form id="chatForm"><input id="chatInput" maxlength="240" placeholder="اكتب رسالة واضغط Enter..." autocomplete="off"><button>إرسال</button></form></section>
+  <div id="notice"></div>
+</div>
+<script>if("serviceWorker" in navigator) addEventListener("load",()=>navigator.serviceWorker.register("./sw.js").catch(()=>{}));</script><script type="module" src="game.js"></script>
+</body></html>
