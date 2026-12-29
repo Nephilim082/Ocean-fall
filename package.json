@@ -1,0 +1,8 @@
+{
+  "name": "ocean-fall-starter",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Browser-based 3D ocean survival multiplayer starter",
+  "scripts": { "start": "node server.js" },
+  "dependencies": { "express": "^4.21.2", "ws": "^8.18.0" }
+}
